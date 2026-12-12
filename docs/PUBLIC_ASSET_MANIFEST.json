@@ -1,0 +1,38 @@
+{
+  "assets/apple-touch-icon.png": {
+    "bytes": 30929,
+    "sha256": "51d0a868770f4255915587dfb8f3d2f20444f75e3b34d5b3295a7768fbc160ff"
+  },
+  "assets/favicon.ico": {
+    "bytes": 11931,
+    "sha256": "a561fcaaa1e3cffd4f9f2578e6c42d8ea1493f3cbd22a450c22659a2eddd4b20"
+  },
+  "assets/favicon.png": {
+    "bytes": 34896,
+    "sha256": "98f87f8fb21992b95b5375bdb3c4a22fa26fb8aab3368c70602f45e1c87d6565"
+  },
+  "assets/movel-studio-dark-800.webp": {
+    "bytes": 23704,
+    "sha256": "dadad5bf0b51a6f725532d507e6aeddc32ce7cae1b55d2eb66bcbf1bae0b2bed"
+  },
+  "assets/movel-studio-dark.webp": {
+    "bytes": 71812,
+    "sha256": "d65c581104fbbe5598f3b9b08110894c278f2ee055ba2cb7f0c83f5ead9b9a85"
+  },
+  "assets/movel-studio-light-800.webp": {
+    "bytes": 34292,
+    "sha256": "4ae89ef3de269f05c8edc15bb8bb47341752172f3126bd94affd041e1dc40c7b"
+  },
+  "assets/movel-studio-light.webp": {
+    "bytes": 122380,
+    "sha256": "56e756a5da57c9fed718a6429b2093f83185a8c316b8744747e2a74f43488315"
+  },
+  "assets/robud-logo.webp": {
+    "bytes": 19858,
+    "sha256": "c6dd387bd6a4fb2337b2a1280f0a0069c99a3a96c4d5cfbe457a00762e54b93c"
+  },
+  "assets/social-cover.jpg": {
+    "bytes": 69354,
+    "sha256": "68fa85818f5e8d4e764df7e52be4e8ec3dd3f54c0a35be021b9e54c72d29670a"
+  }
+}

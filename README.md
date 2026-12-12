@@ -1,91 +1,103 @@
-# ROBUD Website — MOVEL Investor Edition
+# ROBUD / Movel — 제품 중심 홈페이지 + People
 
-현재 운영 중인 `robud.kr` 홈페이지를 기반으로 MOVEL 제품·기술·소프트웨어·개발 현황을 소개하는 정적 웹사이트입니다.
+이 패키지는 승인한 외관 보정 이미지, Movel 제품 소개, 소프트웨어 데모, People, 문의를 묶은 **배포용 정적 웹사이트 소스**입니다. Figma 화면을 이미지로 붙인 홈페이지가 아니라 HTML/CSS/JavaScript로 구현했습니다.
 
-## 주요 구성
-- Home: 실제 MOVEL 개발 시제품 사진과 제품 핵심 메시지
-- Technology: 센싱·실시간 제어·안전·통신·응용/분석·비즈니스 플랫폼의 6계층 구조
-- MOVEL: 제품 소개 및 시뮬레이션 UI 예시
-- Software: WID Studio 데모 안내 및 실행 링크
-- Applications: 초기 고객인 헬스장·PT센터를 우선 소개
-- Development Status: 현재 확보한 개발 기반과 다음 검증 과제 구분
-- Korean / English language toggle
+## 이번 버전: 3.2.0
 
-## 개발 상태 표기 원칙
-- 하드웨어 시제품 사진은 실제 제공된 개발 시제품 촬영본입니다.
-- EMG 엣지 처리 구현 여부는 제공된 개발 자료의 기재를 반영했습니다.
-- WID Studio는 시뮬레이션 데이터 기반 데모이며 실제 MOVEL 장치 측정값을 표시하지 않습니다.
-- 실제 장치의 BLE/Wi-Fi 연결, 모터 제어, 안전 기능 및 센터용 데이터 플랫폼은 완성·검증된 기능으로 표시하지 않습니다.
-- 고객 도입, 임상 효능, 인증, 정확도 또는 안전성에 관한 검증되지 않은 주장은 포함하지 않습니다.
+멤버 사진 없이 이름·직책·관련 경력 중심으로 구성했습니다. 승인된 Movel 제품 사진과 기존 화면·문의·소프트웨어 데모는 유지합니다. `public/assets/people`은 삭제되어 있습니다.
 
-## 폴더 구조
-```text
-robudWebsite/
-├── public/
-│   ├── index.html
-│   ├── styles.css
-│   ├── app.js
-│   ├── config.js
-│   ├── assets/
-│   │   ├── robud-logo.webp
-│   │   ├── movel-prototype.webp
-│   │   ├── favicon.png
-│   │   └── social-cover.jpg
-│   ├── studio/
-│   │   ├── index.html
-│   │   ├── app.js
-│   │   └── style.css
-│   ├── _headers
-│   ├── robots.txt
-│   └── sitemap.xml
-├── wrangler.jsonc
-├── package.json
-├── README.md
-├── .gitignore
-└── .gitattributes
+## 포함된 화면
+
+- `/` — 제품 중심 메인 / 회사 소개 / 팀 요약
+- `/movel/` — 제품 상세 / 구성 / 사용 흐름 / 개발 정보 / FAQ
+- `/software/` — Movel Studio 소개
+- `/people/` — 박준혁, 정희윤, 육성훈, 서창현 / 역할·경력
+- `/contact/` — 문의 초안 작성 / 메일 앱 열기 / 초안 복사
+- `/privacy/` — 이 코드의 데이터 처리 안내
+- `/studio/` — 장치에 연결하지 않는 소프트웨어 시뮬레이션
+- 각 화면의 `/en/` 영문 버전
+
+## 가장 먼저 읽어야 할 사항
+
+1. **아직 GitHub에 커밋하거나 Cloudflare에 배포하지 않았습니다.**
+2. People은 최신 `로버드_Movel_IR_v21.pdf` 16~17쪽을 기준으로 박준혁·정희윤·육성훈·서창현 네 분의 역할·경력을 반영했습니다. 사용자 요청에 따라 **프로필 사진·아바타·빈 사진 영역 없이 텍스트만** 표시합니다. 개인 전화번호·생년월일을 넣지 않았습니다.
+3. 제품 이미지는 사용자가 승인한 AI 보정 홍보 이미지입니다. 실제 외관·세부 구조와 차이가 있을 수 있음을 페이지에 표시했습니다. 제품 표면에 들어간 브랜드 표기와 등록표시(® 등)는 운영자가 실제 사용 가능 여부를 확인해야 합니다.
+4. **내부 사진, 분해도, 설계 도면, 펌웨어·통신 프로토콜, 원본 IR, 사진 ZIP을 public에 넣지 않았습니다.**
+5. 문의 폼은 사이트 서버로 보내지 않습니다. 메일 앱에서 사용자가 최종 발송합니다.
+6. 데모는 가상 신호이며 Bluetooth/Wi-Fi/모터 연결 코드가 없습니다. 데모의 숫자는 안전 사양이나 운동 처방이 아닙니다.
+
+## 기존 사이트를 안전하게 교체
+
+### 1. 백업
+기존 저장소가 `Peter0105/robudWEbsite`인지 확인합니다. 기존 `public` 폴더는 **저장소 바깥**의 개인 백업 폴더로 복사하세요. 비공개 사진이 포함된 백업을 `public/backup`이나 공개 Git 저장소에 저장하지 마세요.
+
+### 2. public은 병합이 아니라 통째로 교체
+기존 저장소의 `public` 폴더를 지우고 이번 패키지의 `public` 폴더를 넣습니다. 단순히 파일을 덮어쓰면 이전에 공개된 내부 사진이 남을 수 있습니다. 다른 파일은 같은 위치에 교체하고 `scripts`, `content`, `docs`도 추가합니다. 기존 `.git` 폴더는 유지하세요.
+
+**폴더 위치**
 ```
+robudWEbsite/
+  public/             <- 이번 public 폴더
+  scripts/
+  content/
+  docs/
+  package.json
+  wrangler.jsonc
+  README.md
+```
+`robudWEbsite/ROBUD_MOVEL_RELEASE_v3_2/public`처럼 한 겹 더 중첩하지 마세요. ZIP 자체를 GitHub에 올리지 마세요.
 
-## Cloudflare 배포
-기존 Worker 이름 `solitary-pond-e758`와 `wrangler.jsonc` 설정을 유지합니다.
-
-| 항목 | 값 |
-|---|---|
-| Worker | `solitary-pond-e758` |
-| Root directory | 저장소 최상위 |
-| Build command | 비워 둠 |
-| Deploy command | `npx wrangler deploy` |
-| 정적 파일 경로 | `./public` |
-
-GitHub 저장소의 `main` 브랜치에 변경사항을 커밋·푸시하면 Cloudflare 자동 배포가 실행됩니다. ZIP 파일 자체를 저장소에 올리지 말고, 압축을 푼 뒤 폴더 안의 파일과 폴더를 저장소 최상위에 반영하세요.
-
-## 로컬 확인
-Node.js 설치 후 저장소 최상위에서 실행합니다.
-
+### 3. 검사 (Node.js 필요, 검사 자체는 추가 패키지 설치 불필요)
 ```sh
-npm install
 npm run check
-npm run dev
+npm test
 ```
 
-`https://robud.kr/studio/` 경로에서 WID Studio 데모를 별도로 실행할 수 있습니다.
+### 4. 변경 내용을 보고 커밋
+```sh
+git status
+git diff --stat
+git add -A public scripts content docs package.json wrangler.jsonc README.md CHANGELOG.md .gitignore .gitattributes
+git commit -m "Update ROBUD team profiles without member photos"
+git push origin main
+```
 
-## 검색 노출 및 SEO
-- `public/index.html`: 로버드(ROBUD), 착용형 로봇, Movel 중심의 제목·설명·키워드 및 Open Graph 메타데이터 적용
-- `public/robots.txt`: 전체 공개 페이지의 검색 로봇 수집 허용 및 사이트맵 경로 안내
-- `public/sitemap.xml`: 대표 홈페이지 URL과 최종 수정일 등록
-- `public/_headers`: 검색 색인을 차단하던 `X-Robots-Tag` 제거
-- 푸터의 임시 도메인 연결 전 시안 문구 제거
+### 5. Cloudflare
+기존 Worker `solitary-pond-e758` / `main` / 배포 명령 `npx wrangler deploy`를 유지합니다. 별도 빌드 명령은 필요하지 않습니다. 이름·호환 날짜·`assets.directory`·`keep_vars`는 대화에서 제공된 기존 소스 기준으로 유지했습니다. 새로운 DNS·메일 설정이나 www 리디렉션은 변경하지 않았습니다.
 
-배포 후 Google Search Console과 네이버 서치어드바이저에 사이트를 등록하고 `https://robud.kr/sitemap.xml`을 제출해야 검색 수집을 요청할 수 있습니다. 검색 결과 반영 및 순위는 검색 엔진의 평가·수집 시점에 따라 달라집니다.
+### 6. 배포 후 확인
+메인, Movel 상세, People, 문의, 데모, 한국어/영어 전환, 모바일 메뉴, `robots.txt`, `sitemap.xml`을 실제 브라우저에서 확인합니다. Cloudflare의 성공 상태만으로 화면·문의 기능까지 검증된 것은 아닙니다.
 
-네이버 서치어드바이저 소유권 확인용 메타 태그는 `public/index.html`의 `<head>` 안에 추가되어 있습니다. 인증 코드를 변경해야 할 때만 발급받은 값으로 교체하세요.
+## 컴퓨터에서 미리보기
+추가 도구 없이 `public/index.html`을 브라우저에서 열 수 있습니다. 별도로 제공한 단일 HTML 미리보기는 모든 페이지와 이미지를 내장합니다. **확인용 HTML을 public/index.html 대신 올리지 마세요.**
 
-## 문의
-`robudofficial@robud.kr`
+개발 서버가 필요하면 저장소 폴더에서:
+```sh
+python -m http.server 8000 --directory public
+```
+Windows에서는 환경에 따라 `py -m http.server 8000 --directory public`을 사용합니다. `http://localhost:8000`으로 접속합니다.
 
-문의 양식은 서버로 자동 전송하지 않고, 사용자의 메일 앱에서 초안을 여는 방식입니다.
+## 검색엔진 설정
+- 홈 제목·국문 브랜드·Movel 키워드 유지
+- 국문 설명 80자 이하
+- 네이버 소유권 코드 `5ba5abf4e7b110651efd0fb26febafb31836d2d0` 유지
+- canonical / Open Graph / 언어별 alternate
+- 사이트맵에 공개 소개 페이지 12개 등록
+- robots.txt는 전체 수집 허용
+- 데모·404에만 noindex 적용; 데모는 사이트맵 제외
+- `_headers`의 전체 페이지 noindex 없음
+- 메인과 서브페이지의 메타 정보를 자바스크립트로 덮어쓰지 않음
 
+## 콘텐츠 수정
+- 전체 색상·여백·반응형: `public/styles.css`
+- 문의·모바일 메뉴: `public/app.js`
+- 팀 이름·역할·경력: `content/team.json`을 수정하고 `npm run team` 실행. 한국어·영어의 메인 및 People HTML 네 곳에 같은 팀 정보가 정적으로 반영됩니다.
+- 위 명령 이후 생성된 HTML도 커밋하세요. Cloudflare에서 별도 빌드 명령을 설정할 필요는 없습니다.
+- 새 사진: 외관 공개 승인 후 `public/assets`와 `docs/PUBLIC_ASSET_MANIFEST.json`의 허용 목록을 함께 수정
+- 실제 연락 이메일: contact 파일, footer가 있는 HTML, `public/app.js`에 함께 반영
 
-## Website design direction (2026-11-18)
+## 검증 범위
+JavaScript 구문, 파일 경로, 메타 정보, 내부 링크, 중복 ID, 공개 자산 허용 목록, 데모 계산·내보내기 단위 테스트를 실행했습니다. 실제 브라우저 렌더링/클릭 테스트, Cloudflare 배포, 메일 앱 발송, Figma 직접 편집은 수행하지 않았습니다. 자세한 내용은 `docs/QA.md`를 보세요.
 
-The homepage has been redesigned around ROBUD as the company, MOVEL as the first product, and WID Studio as the software demonstration. The design study and implementation rationale are documented in [DESIGN_RESEARCH.md](./DESIGN_RESEARCH.md). The redesign retains existing prototype and simulation disclaimers; do not replace them with unverified product claims.
+## 과거 공개 파일 주의
+새 public에서 내부 사진을 제거해도 과거 Git 커밋, 이미 배포된 옛 버전, 외부 캐시·복사본이 자동 삭제되는 것은 아닙니다. 민감 파일이 실제로 공개되었다면 해당 공개 경로와 이력을 별도로 확인해야 합니다. 이번 패키지는 과거 원격 저장소나 배포 이력을 변경하지 않았습니다.

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "park",
+    "name": "박준혁",
+    "role": [
+      "대표 · 연구 총괄",
+      "CEO · Research Lead"
+    ],
+    "discipline": "RESEARCH & ROBOTICS",
+    "intro": [
+      "착용형 로봇 연구와 기구·구동·제어 통합, 인체 평가 경험을 바탕으로 Movel의 제품 개발과 검증을 이끕니다.",
+      "Leads Movel’s product development and validation through wearable-robotics research, integrated mechanical and control engineering, and human evaluation."
+    ],
+    "focus": [
+      "착용형 로봇 연구 · 제품 개발 · 검증",
+      "Wearable robotics · Product development · Validation"
+    ],
+    "bio": [
+      [
+        "DGIST 로봇및기계전자공학과 조교수",
+        "Assistant Professor, Robotics and Mechatronics Engineering, DGIST"
+      ],
+      [
+        "Columbia University 기계공학 박사",
+        "Ph.D. in Mechanical Engineering, Columbia University"
+      ],
+      [
+        "전 University of Central Florida 조교수 · 전 미국 육군연구소 연구원",
+        "Former Assistant Professor, University of Central Florida; former researcher, U.S. Army Research Laboratory"
+      ]
+    ],
+    "source": {
+      "document": "로버드_Movel_IR_v21.pdf",
+      "pages": [
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "id": "jeong",
+    "name": "정희윤",
+    "role": [
+      "하드웨어 구동부·제어",
+      "Actuation & Control"
+    ],
+    "discipline": "ACTUATION & CONTROL",
+    "intro": [
+      "하드웨어 구동부와 제어 개발을 담당합니다. 메카트로닉스와 로봇공학을 바탕으로 Movel의 움직임을 구현합니다.",
+      "Develops hardware actuation and control for Movel, drawing on a background in mechatronics and robotics."
+    ],
+    "focus": [
+      "구동부 개발 · 장치 제어",
+      "Actuation development · Device control"
+    ],
+    "bio": [
+      [
+        "DGIST 로봇공학 대학원",
+        "Graduate studies in Robotics, DGIST"
+      ],
+      [
+        "한국기술교육대학교 메카트로닉스 학사",
+        "Bachelor’s degree in Mechatronics, Korea University of Technology and Education"
+      ],
+      [
+        "대한기계학회 학술대회 대상 (2024)",
+        "Grand Prize, Korean Society of Mechanical Engineers conference (2024)"
+      ]
+    ],
+    "source": {
+      "document": "로버드_Movel_IR_v21.pdf",
+      "pages": [
+        17
+      ]
+    }
+  },
+  {
+    "id": "yuk",
+    "name": "육성훈",
+    "role": [
+      "하드웨어 착용부·제작",
+      "Wearable Hardware & Fabrication"
+    ],
+    "discipline": "WEARABLE HARDWARE",
+    "intro": [
+      "커프와 웨어러블 기구를 설계하고 시제품을 제작·검증합니다. 신체와 장치를 연결하는 착용부 개발을 담당합니다.",
+      "Designs cuffs and wearable mechanisms, fabricates and tests prototypes, and develops the wearable interface between body and device."
+    ],
+    "focus": [
+      "커프·웨어러블 기구 설계 · 시제품 검증",
+      "Cuff and wearable-mechanism design · Prototype testing"
+    ],
+    "bio": [
+      [
+        "DGIST 기계공학",
+        "Mechanical Engineering, DGIST"
+      ],
+      [
+        "커프·웨어러블 기구 설계 및 시제품 검증",
+        "Cuff and wearable-mechanism design; prototype testing"
+      ],
+      [
+        "키오스크 하드웨어 개발 경험",
+        "Experience in kiosk hardware development"
+      ]
+    ],
+    "source": {
+      "document": "로버드_Movel_IR_v21.pdf",
+      "pages": [
+        17
+      ]
+    }
+  },
+  {
+    "id": "seo",
+    "name": "서창현",
+    "role": [
+      "사업화·실증",
+      "Business Development & Field Validation"
+    ],
+    "discipline": "BUSINESS & FIELD VALIDATION",
+    "intro": [
+      "고객 개발, 시장 검증과 현장 실증 운영을 담당합니다. 센터의 요구를 제품 개발과 사업화에 연결합니다.",
+      "Leads customer discovery, market validation and field-pilot operations, connecting training-center needs with product development and commercialization."
+    ],
+    "focus": [
+      "고객 개발 · 시장 검증 · 실증 운영",
+      "Customer discovery · Market validation · Field pilots"
+    ],
+    "bio": [
+      [
+        "DGIST 기계공학",
+        "Mechanical Engineering, DGIST"
+      ],
+      [
+        "고객 개발·시장 검증·실증 운영",
+        "Customer discovery, market validation and field-pilot operations"
+      ],
+      [
+        "ICROS 학부생논문상 (2026)",
+        "ICROS Undergraduate Paper Award (2026)"
+      ]
+    ],
+    "source": {
+      "document": "로버드_Movel_IR_v21.pdf",
+      "pages": [
+        17
+      ]
+    }
+  }
+]

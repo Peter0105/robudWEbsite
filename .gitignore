@@ -3,7 +3,10 @@ node_modules/
 .env
 .env.*
 .dev.vars
-.dev.vars.*
 *.log
 .DS_Store
 Thumbs.db
+# Never commit unpublished IR documents, internal photos or local backups.
+private/
+backups/
+*_private/

@@ -1,16 +1,22 @@
-# Changelog
+# 3.2.0 — 2026-12-12
 
-## 2026-11-18 — Brand experience redesign
+- 최신 IR v21: 박준혁·정희윤·육성훈·서창현의 역할과 경력을 한국어·영어 메인 및 People 페이지에 통일.
+- 사용자 후속 요청: 멤버 사진, 인물 이미지 파일, 빈 사진 자리, 아바타를 모두 제외.
+- `content/team.json` + `npm run team`으로 동일한 팀 소개를 네 페이지에 생성.
+- People 텍스트 중심 반응형 배치, 모바일 단일 열 적용.
+- 승인된 제품 외관 이미지, 소프트웨어 데모, 도메인·SEO·네이버 소유권 인증 유지.
+- 내부 사진·원본 IR·설계 파일은 배포에 포함하지 않음.
+- GitHub 및 Cloudflare 실배포는 수행하지 않음.
 
-- Repositioned the homepage hero around ROBUD as the company and MOVEL as its first product.
-- Updated Korean and English hero messaging to communicate wearable robotics and movement-data analysis more directly.
-- Rebuilt the visual hierarchy with a cinematic dark hero, larger prototype photography, clearer product labels, stronger section structure, and refined responsive layouts.
-- Updated visual styling for technology architecture, MOVEL, WID Studio, applications, development status, vision, and contact sections.
-- Preserved the existing ROBUD logo, actual prototype photograph, WID Studio demo, inquiry workflow, language switch, SEO metadata, robots.txt, and sitemap.xml.
-- Kept disclosures that the WID Studio charts use simulated data and that product specifications, device integration, safety validation, and field deployment remain subject to development and verification.
-- Added `DESIGN_RESEARCH.md` documenting the reference study and ROBUD-specific design decisions.
+# 변경 기록
 
-## 2026-11-17 — SEO and Naver setup
-
-- Added Naver site verification and search metadata.
-- Added robots.txt and sitemap.xml.
+## 3.0.0 — 2026-12-12
+- 승인한 외관 보정 제품 사진을 사용한 제품 중심 사이트 구현.
+- 메인, Movel 상세, 소프트웨어, People, 문의, 개인정보 안내, 시뮬레이션 데모와 영문 화면 추가.
+- 기존 IR·사업계획서 기준 팀원 4인 이름·역할·경력 반영. 인물 사진·수치·개인 연락처 임의 추가 없음.
+- 공개 파일에 내부 사진, 설계도, 원본 IR, 통신 프로토콜을 포함하지 않음.
+- 이전 WID 데모의 사용자 흐름을 참고한 공개 전용 시뮬레이션 구현. 실제 장치 연결 불가.
+- 모바일 메뉴, 문의 초안 열기·복사, 세션 요약·JSON/CSV 내보내기 구현.
+- 네이버 인증, 검색 허용, canonical, OG, 사이트맵 유지·확장.
+- 기존 Cloudflare Worker 식별자와 정적 파일 배포 루트 유지.
+- 정적 검사와 데모 단위 테스트 추가. 원격 배포는 수행하지 않음.

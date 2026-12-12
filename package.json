@@ -1,12 +1,14 @@
 {
   "name": "robud-website",
-  "version": "2.0.0",
+  "version": "3.2.0",
   "private": true,
-  "description": "ROBUD website — Cloudflare Workers static assets",
+  "description": "ROBUD / Movel — product, software, people and contact website",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "check": "node --check public/app.js && node --check public/config.js && node --check public/studio/app.js"
+    "check": "node scripts/check.cjs",
+    "test": "node --test scripts/*.test.cjs",
+    "team": "node scripts/build-team.cjs"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
