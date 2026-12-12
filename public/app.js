@@ -86,7 +86,7 @@
       }
       const mail = document.createElement('a'); mail.href = target;
       document.body.appendChild(mail); mail.click(); mail.remove();
-      status.textContent = text('메일 앱에서 초안을 확인한 뒤 직접 발송해 주세요. 사이트에서 전송한 것은 아닙니다. 메일 앱이 열리지 않으면 ‘초안 복사’를 사용하세요.', 'Review and send the draft in your email application. It has not been submitted by this site. Use Copy draft if no email app opens.');
+      status.textContent = text('메일 앱에서 발송해 주세요. 앱이 열리지 않으면 ‘초안 복사’를 이용하세요.', 'Send the draft in your email app. If it does not open, use Copy draft.');
     });
     document.querySelector('#copy-inquiry')?.addEventListener('click', async () => {
       const result = draft(); if (!result) return;
@@ -115,7 +115,7 @@
         imageDialog.addEventListener('close',()=>photoReturnFocus?.focus?.());
       }
       const display=imageDialog.querySelector('img');display.src=image.currentSrc||image.src;display.alt=image.alt;
-      imageDialog.querySelector('p').textContent=text('외관 기반 AI 보정 홍보 이미지입니다. 실제 제품과 세부 차이가 있을 수 있습니다.','AI-retouched exterior promotional image. Details may differ from the actual product.');
+      imageDialog.querySelector('p').textContent=text('제품 소개용 보정 이미지','Retouched product image');
       photoReturnFocus=trigger;
       if(typeof imageDialog.showModal==='function')imageDialog.showModal();
       else {imageDialog.setAttribute('open','');}

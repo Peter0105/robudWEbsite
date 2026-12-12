@@ -1,16 +1,20 @@
 {
   "name": "robud-website",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "private": true,
   "description": "ROBUD / Movel — product, software, people and contact website",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "check": "node scripts/check.cjs",
+    "check": "node scripts/check.cjs && node scripts/check-seo.cjs",
     "test": "node --test scripts/*.test.cjs",
-    "team": "node scripts/build-team.cjs"
+    "team": "node scripts/build-team.cjs",
+    "check:live": "node scripts/check-live.cjs"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

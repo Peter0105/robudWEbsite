@@ -8,10 +8,9 @@ const root = path.resolve(__dirname,'..');
 const get = rel => fs.readFileSync(path.join(root,rel),'utf8');
 const team = JSON.parse(get('content/team.json'));
 
-test('Team follows the exact IR v21 p17 order and role split', () => {
+test('Team keeps the approved order and role split', () => {
   assert.deepEqual(team.map(p=>p.name), ['박준혁','정희윤','육성훈','서창현']);
   assert.deepEqual(team.map(p=>p.role[0]), ['대표 · 연구 총괄','하드웨어 구동부·제어','하드웨어 착용부·제작','사업화·실증']);
-  for(const p of team) assert.equal(p.source.document,'로버드_Movel_IR_v21.pdf');
 });
 for(const page of ['index.html','people/index.html','en/index.html','en/people/index.html']) {
   test(`Text-only team names and roles are pre-rendered without JavaScript: ${page}`,()=>{

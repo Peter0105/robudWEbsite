@@ -21,7 +21,7 @@ for(const file of pages){
  for(const match of s.matchAll(/\b(?:src|href)="([^"]+)"/g)){
   const link=match[1];if(/^(?:https?:|mailto:|data:|tel:|javascript:)/.test(link))continue;
   const [target,hash]=link.split('#');const filePart=target.split('?')[0];
-  let dest=filePart?path.resolve(path.dirname(file),decodeURIComponent(filePart)):file;
+  let dest=filePart?(filePart.startsWith('/') ? path.resolve(pub, '.'+decodeURIComponent(filePart)) : path.resolve(path.dirname(file),decodeURIComponent(filePart))):file;
   check(dest.startsWith(pub+path.sep)||dest===pub,rel+': link remains within public');
   if(fs.existsSync(dest)&&fs.statSync(dest).isDirectory())dest=path.join(dest,'index.html');
   check(fs.existsSync(dest),rel+': missing '+link);
