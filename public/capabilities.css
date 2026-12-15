@@ -1,0 +1,341 @@
+/* The approved Preview 01 main design, namespaced to avoid changing legacy pages. */
+.capability{--bg:#fff;--soft:#f5f6f9;--ink:#15192a;--muted:#656a7a;--line:#e4e6ed;--accent:#5b49de;--accent2:#34247e;--pale:#eeebfc;--card:#fff;--max:1720px;--radius:22px;--font:"Pretendard","Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+.capability *{box-sizing:border-box}
+.capability{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.7;word-break:keep-all;transition:background .25s,color .25s}
+.capability button,.capability a{-webkit-tap-highlight-color:transparent}
+.capability button,.capability input{font:inherit}
+.capability button,.capability a{touch-action:manipulation}
+.capability a{color:inherit;text-decoration:none}
+.capability button{cursor:pointer}
+.capability button:focus-visible,.capability a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.capability button{color:inherit}
+.capability img{display:block;max-width:100%}
+.capability .cap-wrap{width:calc(100% - 144px);max-width:var(--max);margin-inline:auto}
+.capability .cap-preview-bar{height:34px;background:var(--soft);border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.02em;color:var(--muted)}
+.capability .cap-preview-inner{display:flex;align-items:center;justify-content:space-between;height:100%}
+.capability .cap-preview-id{display:flex;align-items:center;gap:14px}
+.capability .cap-preview-id b{font-family:var(--mono);font-weight:500;letter-spacing:.1em;color:var(--ink)}
+.capability .cap-preview-id span{padding-left:14px;border-left:1px solid var(--line)}
+.capability .cap-theme-control{display:flex;align-items:center;gap:5px}
+.capability .cap-theme-label{margin-right:8px}
+.capability .cap-theme-button{border:0;background:transparent;border-radius:5px;padding:1px 10px;font-size:11px;line-height:22px;color:var(--muted)}
+.capability .cap-theme-button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.capability .cap-site-header{height:96px;border-bottom:1px solid var(--line);background:var(--bg)}
+.capability .cap-header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.capability .cap-brand{width:166px;flex:none}
+.capability .cap-brand img{width:100%;height:auto}
+.capability .cap-logo-white{display:none}
+.capability nav{display:flex;gap:44px;align-self:stretch;align-items:stretch;margin-left:70px}
+.capability nav a{display:flex;align-items:center;font-size:15px;font-weight:550;position:relative;white-space:nowrap;color:var(--muted)}
+.capability nav a[aria-current=page]{color:var(--ink);font-weight:750}
+.capability nav a[aria-current=page]:after{position:absolute;content:"";height:3px;bottom:0;left:0;right:0;background:var(--accent)}
+.capability nav a:hover{color:var(--accent)}
+.capability .cap-header-links{display:flex;align-items:center;gap:29px;font-size:13px}
+.capability .cap-header-links>a:first-child{color:var(--muted)}
+.capability .cap-header-contact{padding:10px 18px;border-radius:7px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:26px;font-size:13px}
+.capability .cap-arrow{font-size:18px;line-height:1}
+.capability .cap-hero{padding:64px 0 54px}
+.capability .cap-hero-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:64px;align-items:center}
+.capability .cap-eyebrow{font-size:13px;font-weight:650;letter-spacing:.06em;color:var(--accent);display:flex;align-items:center;gap:10px;margin:0 0 27px}
+.capability .cap-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;flex:none}
+.capability .cap-hero h1{font-size:clamp(43px,4.45vw,80px);font-weight:750;line-height:1.27;letter-spacing:-.061em;margin:0 0 27px}
+.capability .cap-hero h1 .cap-accent{color:var(--accent)}
+.capability .cap-hero-description{font-size:17px;line-height:1.95;color:var(--muted);max-width:600px;margin:0 0 32px;letter-spacing:-.02em}
+.capability .cap-hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.capability .cap-button{display:inline-flex;align-items:center;justify-content:center;gap:34px;border-radius:7px;padding:15px 22px;font-weight:650;font-size:14px;border:1px solid var(--line);background:var(--card);transition:transform .18s,background .18s}
+.capability .cap-button:hover{transform:translateY(-2px)}
+.capability .cap-button-primary{background:var(--accent);border-color:var(--accent);color:white}
+.capability .cap-button-secondary{background:transparent}
+.capability .cap-hero-meta{margin-top:38px;display:flex;gap:13px;align-items:center;color:var(--muted);font-size:11px}
+.capability .cap-status{color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));padding:4px 9px;border-radius:4px;font-weight:650;font-size:10px;background:var(--pale)}
+.capability .cap-hero-figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;background:#e9edf3;isolation:isolate;aspect-ratio:4 / 3}
+.capability .cap-hero-image{width:100%;height:100%;object-fit:cover}
+.capability .cap-image-index{position:absolute;top:24px;left:26px;display:flex;align-items:center;gap:10px;z-index:2}
+.capability .cap-index-number{font-size:11px;letter-spacing:.04em;font-family:var(--mono);color:#2c3548;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.8);padding:6px 10px;border-radius:5px;backdrop-filter:blur(8px)}
+.capability .cap-hero-figure figcaption{position:absolute;bottom:18px;right:18px;color:#364056;font-size:10px;background:rgba(255,255,255,.9);padding:4px 9px;border-radius:4px;backdrop-filter:blur(8px)}
+.capability .cap-aerial-hero{background:radial-gradient(ellipse at 58% 45%,#f9fbff,#e1e6ef);border:1px solid #e6e9ef}
+.capability .cap-aerial-hero .cap-hero-image{object-fit:contain;padding:13px 40px}
+.capability .cap-hero-figure .cap-side-stamp{position:absolute;bottom:28px;left:26px;font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:#6d788e;writing-mode:vertical-rl;transform:rotate(180deg)}
+.capability .cap-first-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.capability .cap-strip-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:28px 0}
+.capability .cap-strip-item{display:flex;align-items:center;gap:20px;padding-left:35px;border-left:1px solid var(--line)}
+.capability .cap-strip-item:first-child{padding-left:0;border-left:0}
+.capability .cap-strip-number{font:12px var(--mono);color:var(--accent);padding-top:3px}
+.capability .cap-strip-item strong{display:block;font-size:16px;font-weight:650;letter-spacing:-.02em}
+.capability .cap-strip-item small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.capability .cap-section{padding:96px 0}
+.capability .cap-section-kicker{font-size:11px;letter-spacing:.12em;color:var(--accent);font-weight:650;margin:0 0 18px}
+.capability .cap-section h2{font-size:clamp(30px,3vw,48px);line-height:1.38;letter-spacing:-.045em;font-weight:700;margin:0}
+.capability .cap-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;margin-bottom:40px}
+.capability .cap-section-head>p{color:var(--muted);font-size:14px;line-height:1.9;max-width:460px;margin:0 0 6px}
+.capability .cap-system-section{background:var(--soft)}
+.capability .cap-system-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.capability .cap-system-visual{min-height:520px;border:1px solid var(--line);border-radius:18px;position:relative;overflow:hidden;background:var(--card);display:flex;align-items:center;justify-content:center}
+.capability .cap-system-visual:before{position:absolute;content:"";width:390px;height:390px;border:1px solid var(--line);border-radius:50%}
+.capability .cap-system-visual:after{position:absolute;content:"";width:270px;height:270px;border:1px solid var(--line);border-radius:50%}
+.capability .cap-system-visual img{position:relative;z-index:1;max-height:455px;max-width:75%;object-fit:contain}
+.capability .cap-visual-label{position:absolute;top:22px;left:24px;font-size:11px;font-weight:600;color:var(--muted)}
+.capability .cap-visual-caption{position:absolute;bottom:20px;right:22px;font-size:10px;color:var(--muted)}
+.capability .cap-feature-list{display:grid;grid-template-rows:repeat(3,1fr);gap:14px}
+.capability .cap-feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 30px;display:grid;grid-template-columns:40px 1fr;gap:18px}
+.capability .cap-feature-no{color:var(--accent);font-family:var(--mono);font-size:12px;padding-top:6px}
+.capability .cap-feature h3{font-size:19px;letter-spacing:-.03em;line-height:1.5;margin:0 0 9px}
+.capability .cap-feature p{font-size:13px;line-height:1.85;color:var(--muted);margin:0}
+.capability .cap-scope-note{margin-top:22px;display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:11px;line-height:1.9}
+.capability .cap-scope-note b{color:var(--ink);font-weight:650;white-space:nowrap}
+.capability .cap-scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.capability .cap-scene{margin:0;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--card)}
+.capability .cap-scene img{width:100%;aspect-ratio:2.2;object-fit:cover}
+.capability .cap-scene-body{padding:22px 24px 25px}
+.capability .cap-scene-body small{font:10px var(--mono);color:var(--accent);letter-spacing:.08em}
+.capability .cap-scene-body h3{font-size:19px;margin:8px 0 7px;letter-spacing:-.035em}
+.capability .cap-scene-body p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+.capability .cap-scene-note{font-size:10px;color:var(--muted);margin-top:18px}
+.capability .cap-research-section{padding-top:0}
+.capability .cap-research-panel{padding:55px;border-radius:18px;background:var(--soft);display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:center}
+.capability .cap-research-panel h2{font-size:36px}
+.capability .cap-research-panel p{font-size:13px;color:var(--muted);line-height:1.9;margin:22px 0 0;max-width:560px}
+.capability .cap-research-tags{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.capability .cap-research-tag{border-top:1px solid var(--line);padding-top:18px}
+.capability .cap-research-tag b{font-family:var(--mono);font-size:17px;font-weight:550;letter-spacing:.04em}
+.capability .cap-research-tag span{display:block;font-size:12px;color:var(--muted);margin-top:5px}
+.capability .cap-portfolio{border-top:1px solid var(--line);padding-top:70px}
+.capability .cap-portfolio-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.capability .cap-portfolio-card{padding:25px;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;position:relative;transition:transform .2s,border-color .2s}
+.capability .cap-portfolio-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.capability .cap-portfolio-card.cap-current{background:var(--pale);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.capability .cap-portfolio-card .cap-card-top{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted)}
+.capability .cap-portfolio-card h3{font-size:20px;letter-spacing:-.03em;margin:23px 0 5px}
+.capability .cap-portfolio-card p{margin:0;color:var(--muted);font-size:12px}
+.capability .cap-portfolio-card .cap-card-line{height:3px;background:var(--accent);width:30px;margin-top:28px}
+.capability .cap-portfolio-card[data-product=underwater]{--accent:#087f98}
+.capability .cap-portfolio-card[data-product=aerial]{--accent:#44648b}
+.capability .cap-portfolio-card[data-product=movel]{--accent:#7256c9}
+.capability .cap-contact{background:#172039;color:white;padding:74px 0}
+.capability .cap-contact-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.capability .cap-contact .cap-section-kicker{color:#b6b5fc}
+.capability .cap-contact h2{font-size:42px;font-weight:650;letter-spacing:-.045em;line-height:1.4;margin:0 0 17px}
+.capability .cap-contact p{font-size:13px;line-height:1.9;color:#bdc5d8;margin:0}
+.capability .cap-contact-actions{display:flex;flex-direction:column;align-items:flex-end;gap:14px;flex:none}
+.capability .cap-contact-actions a{font-size:17px;font-weight:500;display:flex;gap:55px;align-items:center;border-bottom:1px solid #626c84;padding-bottom:15px}
+.capability .cap-contact-actions small{font-size:11px;color:#bdc5d8}
+.capability .cap-footer{padding:32px 0;background:var(--bg)}
+.capability .cap-footer-inner{display:flex;justify-content:space-between;align-items:center;gap:32px}
+.capability .cap-footer-brand{font-family:var(--mono);font-size:19px;font-weight:650;letter-spacing:.16em}
+.capability .cap-footer-copy{color:var(--muted);font-size:10px;text-align:right;line-height:1.9}
+.capability .cap-footer-copy span{display:block}
+.capability .cap-review-note{border-top:1px solid var(--line);margin-top:23px;padding-top:17px;color:var(--muted);font-size:10px}
+.capability .cap-review-note strong{color:var(--ink)}
+.capability .cap-movel-hero{display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#eeeafb,#faf9fd 62%,#e9e5fa);padding:48px;color:#2f205b}
+.capability .cap-movel-placeholder{width:100%;max-width:570px;border:1px solid #d8d2ee;background:rgba(255,255,255,.8);padding:38px;border-radius:17px;box-shadow:0 20px 60px #38216b08}
+.capability .cap-placeholder-top{display:flex;align-items:center;justify-content:space-between;font-size:10px;letter-spacing:.08em;color:#7b6d9a}
+.capability .cap-placeholder-name{font-size:72px;letter-spacing:-.05em;font-weight:600;line-height:1.2;margin:36px 0 21px}
+.capability .cap-placeholder-line{height:1px;background:#ddd6ed;margin:26px 0}
+.capability .cap-placeholder-title{font-size:24px;line-height:1.5;font-weight:650;margin-bottom:15px}
+.capability .cap-placeholder-note{font-size:12px;color:#7d748e;line-height:1.9}
+.capability .cap-movel-block{padding:40px;border:1px dashed var(--line);border-radius:16px;background:var(--soft);display:grid;grid-template-columns:repeat(3,1fr);gap:35px}
+.capability .cap-movel-block h3{font-size:20px;line-height:1.5;margin:12px 0}
+.capability .cap-movel-block p{font-size:13px;color:var(--muted);line-height:1.9}
+.capability .cap-fade-in{animation:page-in .3s ease-out}
+@keyframes  page-in{from{opacity:.45;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.capability.cap-dark{--bg:#111722;--soft:#171f2d;--ink:#f0f3fa;--muted:#a0adc2;--line:#2c374a;--accent:#a799ff;--accent2:#c4bcff;--pale:#292540;--card:#1c2535}
+.capability.cap-dark .cap-logo-color{display:none}
+.capability.cap-dark .cap-logo-white{display:block}
+.capability.cap-dark .cap-button-primary{background:#7360e9;border-color:#7360e9;color:#fff}
+.capability.cap-dark .cap-hero-figure{border:1px solid #364153}
+.capability.cap-dark .cap-contact{background:#202a42}
+.capability[data-product=underwater]{--accent:#087f98;--accent2:#075766;--pale:#e6f3f6}
+.capability[data-product=aerial]{--accent:#44648b;--accent2:#263f62;--pale:#eaf0f8}
+.capability[data-product=movel]{--accent:#7256c9;--accent2:#48307c;--pale:#f0ecfb}
+.capability.cap-dark[data-product=underwater]{--accent:#5bd4e7;--pale:#193842}
+.capability.cap-dark[data-product=aerial]{--accent:#92b6e6;--pale:#20314c}
+.capability.cap-dark[data-product=movel]{--accent:#c4acff;--pale:#2e2444}
+@media (min-width:1800px){.capability .cap-hero{padding-top:70px;padding-bottom:56px}
+.capability .cap-hero-grid{gap:72px}
+.capability .cap-hero-description{font-size:19px}
+.capability .cap-hero-meta{font-size:12px;margin-top:43px}
+.capability .cap-eyebrow{font-size:14px}
+.capability .cap-button{font-size:15px;padding:16px 25px}
+.capability .cap-hero-figure{max-height:660px}
+.capability .cap-strip-grid{padding:31px 0}
+.capability .cap-strip-item strong{font-size:18px}
+.capability .cap-strip-item small{font-size:13px}}
+@media (max-width:1350px){.capability .cap-wrap{width:calc(100% - 96px)}
+.capability nav{gap:30px;margin-left:20px}
+.capability .cap-header-links{gap:20px}
+.capability .cap-hero-grid{gap:38px}
+.capability .cap-hero h1{font-size:55px}
+.capability .cap-hero-description{font-size:15px}
+.capability .cap-hero-meta{margin-top:28px;font-size:10px}
+.capability .cap-eyebrow{font-size:11px}
+.capability .cap-hero{padding:52px 0 45px}
+.capability .cap-brand{width:147px}
+.capability .cap-system-visual{min-height:490px}
+.capability .cap-feature{padding:22px}
+.capability .cap-research-panel{gap:35px;padding:40px}}
+@media (max-width:1050px){.capability .cap-wrap{width:calc(100% - 64px)}
+.capability nav{gap:23px;margin-left:0}
+.capability nav a{font-size:14px}
+.capability .cap-header-links>a:first-child{display:none}
+.capability .cap-header-contact{gap:15px;font-size:12px}
+.capability .cap-brand{width:135px}
+.capability .cap-hero-grid{gap:30px;grid-template-columns:1fr 1fr}
+.capability .cap-hero h1{font-size:43px}
+.capability .cap-hero-description{font-size:14px}
+.capability .cap-hero-description br{display:none}
+.capability .cap-hero-actions{gap:8px}
+.capability .cap-button{font-size:12px;padding:12px 15px;gap:18px}
+.capability .cap-hero-meta{font-size:9px;gap:8px}
+.capability .cap-status{font-size:9px}
+.capability .cap-hero .cap-eyebrow{margin-bottom:22px;font-size:10px}
+.capability .cap-strip-item{gap:12px;padding-left:22px}
+.capability .cap-strip-item strong{font-size:14px}
+.capability .cap-strip-item small{font-size:10px}
+.capability .cap-section{padding:70px 0}
+.capability .cap-section-head{gap:32px}
+.capability .cap-section-head>p{font-size:12px;max-width:340px}
+.capability .cap-system-grid{gap:20px;grid-template-columns:.85fr 1.15fr}
+.capability .cap-system-visual{min-height:470px}
+.capability .cap-feature{padding:23px 20px;grid-template-columns:24px 1fr;gap:12px}
+.capability .cap-feature h3{font-size:17px}
+.capability .cap-feature p{font-size:12px}
+.capability .cap-scene-grid{gap:16px}
+.capability .cap-scene-body{padding:20px}
+.capability .cap-scene-body h3{font-size:17px}
+.capability .cap-research-panel{padding:30px}
+.capability .cap-research-panel h2{font-size:28px}
+.capability .cap-portfolio-grid{gap:12px}
+.capability .cap-portfolio-card{padding:20px}
+.capability .cap-portfolio-card h3{font-size:18px}
+.capability .cap-portfolio-card p{font-size:10px}
+.capability .cap-contact h2{font-size:35px}
+.capability .cap-contact-actions a{font-size:14px;gap:20px}
+.capability .cap-movel-hero{padding:28px}
+.capability .cap-movel-placeholder{padding:25px}
+.capability .cap-placeholder-name{font-size:58px;margin:22px 0}
+.capability .cap-placeholder-title{font-size:20px}}
+@media (max-width:760px){.capability .cap-wrap{width:calc(100% - 40px)}
+.capability .cap-preview-bar{height:33px;font-size:9px}
+.capability .cap-preview-id{gap:0}
+.capability .cap-preview-id b{font-size:9px;letter-spacing:.04em}
+.capability .cap-preview-id span{display:none}
+.capability .cap-theme-label{display:none}
+.capability .cap-theme-button{font-size:9px;padding:1px 8px}
+.capability .cap-site-header{height:auto}
+.capability .cap-header-inner{flex-wrap:wrap;gap:0;position:relative;padding-top:18px}
+.capability .cap-brand{width:132px}
+.capability .cap-header-links{margin-left:auto}
+.capability .cap-header-contact{padding:8px 12px;gap:13px;font-size:11px}
+.capability .cap-header-contact .cap-arrow{font-size:15px}
+.capability nav{order:3;flex-basis:100%;margin:18px 0 0;gap:0;justify-content:space-between}
+.capability nav a{font-size:13px;line-height:1;min-height:45px;padding:0 6px}
+.capability nav a:first-child{padding-left:0}
+.capability nav a:last-child{padding-right:0}
+.capability .cap-hero{padding:35px 0 30px}
+.capability .cap-hero-grid{grid-template-columns:1fr;gap:29px}
+.capability .cap-hero h1{font-size:43px;letter-spacing:-.06em;margin-bottom:20px}
+.capability .cap-hero-description{font-size:13px;line-height:1.95;max-width:450px;margin-bottom:23px}
+.capability .cap-hero .cap-eyebrow{font-size:10px;margin-bottom:20px;gap:8px}
+.capability .cap-hero-actions .cap-button{padding:12px 16px;gap:24px;font-size:12px}
+.capability .cap-hero-meta{margin-top:21px;font-size:9px}
+.capability .cap-status{font-size:9px;padding:3px 7px}
+.capability .cap-hero-figure{border-radius:13px}
+.capability .cap-image-index{top:14px;left:14px}
+.capability .cap-index-number{font-size:9px;padding:4px 7px}
+.capability .cap-hero-figure figcaption{font-size:8px;bottom:10px;right:10px;padding:3px 6px}
+.capability .cap-aerial-hero .cap-hero-image{padding:10px 25px}
+.capability .cap-hero-figure .cap-side-stamp{font-size:8px;bottom:18px;left:14px}
+.capability .cap-strip-grid{padding:22px 0;gap:0}
+.capability .cap-strip-item{display:block;padding-left:13px}
+.capability .cap-strip-number{font-size:9px;display:block;margin-bottom:5px;padding-top:0}
+.capability .cap-strip-item strong{font-size:12px;line-height:1.6;letter-spacing:-.04em}
+.capability .cap-strip-item small{font-size:9px;line-height:1.7;margin-top:5px;max-width:100px}
+.capability .cap-section{padding:55px 0}
+.capability .cap-section-kicker{font-size:10px;margin-bottom:13px}
+.capability .cap-section h2{font-size:29px;line-height:1.4}
+.capability .cap-section-head{display:block;margin-bottom:26px}
+.capability .cap-section-head>p{margin-top:17px;font-size:12px;line-height:1.9;max-width:100%}
+.capability .cap-system-grid{grid-template-columns:1fr;gap:15px}
+.capability .cap-system-visual{min-height:350px}
+.capability .cap-system-visual img{max-height:310px}
+.capability .cap-system-visual:before{width:280px;height:280px}
+.capability .cap-system-visual:after{width:185px;height:185px}
+.capability .cap-visual-label{font-size:9px;top:17px;left:18px}
+.capability .cap-visual-caption{font-size:8px;bottom:14px;right:16px}
+.capability .cap-feature-list{gap:10px}
+.capability .cap-feature{padding:22px 18px;gap:10px;grid-template-columns:26px 1fr;border-radius:11px}
+.capability .cap-feature h3{font-size:17px;margin-bottom:7px}
+.capability .cap-feature p{font-size:12px}
+.capability .cap-feature-no{font-size:10px}
+.capability .cap-scope-note{display:block;font-size:10px;line-height:1.9;margin-top:18px}
+.capability .cap-scope-note b{display:block;margin-bottom:4px}
+.capability .cap-scene-grid{grid-template-columns:1fr;gap:17px}
+.capability .cap-scene-body{padding:20px}
+.capability .cap-scene-body h3{font-size:19px}
+.capability .cap-scene-body p{font-size:12px}
+.capability .cap-research-section{padding-top:0}
+.capability .cap-research-panel{grid-template-columns:1fr;gap:28px;padding:28px 23px;border-radius:14px}
+.capability .cap-research-panel h2{font-size:27px}
+.capability .cap-research-panel p{font-size:12px;margin-top:17px}
+.capability .cap-research-tag{padding-top:14px}
+.capability .cap-research-tag b{font-size:16px}
+.capability .cap-research-tag span{font-size:10px}
+.capability .cap-portfolio{padding-top:48px}
+.capability .cap-portfolio-grid{grid-template-columns:1fr 1fr;gap:12px}
+.capability .cap-portfolio-card{padding:19px 16px;border-radius:11px}
+.capability .cap-portfolio-card h3{font-size:18px;margin-top:18px}
+.capability .cap-portfolio-card p{font-size:10px;line-height:1.8}
+.capability .cap-portfolio-card .cap-card-top{font-size:9px}
+.capability .cap-portfolio-card .cap-card-line{margin-top:19px}
+.capability .cap-contact{padding:48px 0}
+.capability .cap-contact-inner{display:block}
+.capability .cap-contact h2{font-size:29px}
+.capability .cap-contact p{font-size:12px}
+.capability .cap-contact-actions{align-items:flex-start;margin-top:30px;gap:10px}
+.capability .cap-contact-actions a{font-size:15px;gap:35px}
+.capability .cap-contact-actions small{font-size:10px}
+.capability .cap-footer{padding:25px 0}
+.capability .cap-footer-inner{display:block}
+.capability .cap-footer-brand{font-size:17px}
+.capability .cap-footer-copy{text-align:left;margin-top:15px;font-size:9px}
+.capability .cap-review-note{font-size:9px;line-height:1.9;margin-top:18px;padding-top:14px}
+.capability .cap-movel-hero{padding:22px;min-height:305px;aspect-ratio:auto}
+.capability .cap-movel-placeholder{padding:23px}
+.capability .cap-placeholder-name{font-size:52px;margin:20px 0}
+.capability .cap-placeholder-title{font-size:19px}
+.capability .cap-placeholder-note{font-size:11px}
+.capability .cap-placeholder-line{margin:17px 0}
+.capability .cap-placeholder-top{font-size:8px}
+.capability .cap-movel-block{grid-template-columns:1fr;gap:18px;padding:25px}
+.capability .cap-movel-block h3{font-size:18px}
+.capability .cap-movel-block p{font-size:12px;margin-bottom:0}}
+@media (max-width:370px){.capability .cap-wrap{width:calc(100% - 32px)}
+.capability .cap-hero h1{font-size:38px}
+.capability nav a{font-size:12px}
+.capability .cap-button{gap:16px!important}}
+@media (prefers-reduced-motion:reduce){.capability *,.capability *:before,.capability *:after{animation:none!important;transition:none!important}}
+@media  print{.capability .cap-preview-bar{display:none}
+.capability .cap-site-header{height:80px}
+.capability .cap-hero{padding:30px 0}
+.capability a[href^="mailto:"]:after{content:""}
+.capability .cap-section{break-inside:avoid}
+.capability .cap-wrap{width:94%}}
+.capability{display:block}
+.capability .cap-hero-image{height:100%}
+.capability .cap-button{line-height:1.7}
+.capability .cap-button-secondary{color:var(--ink)}
+.capability .cap-section-kicker{line-height:1.7}
+.capability section[id]{scroll-margin-top:110px}
+.capability .cap-hero-copy{min-width:0}
+.capability .cap-hero-figure{min-width:0}
+.capability .cap-hero-actions .cap-button{white-space:nowrap}
+.capability[data-product] .cap-contact .cap-button{color:#172039;background:#fff;justify-content:center;border:0;padding:12px 22px;font-size:14px;border-radius:7px;align-self:flex-end}
+.page-capability .people-section{padding-top:72px;padding-bottom:80px}
+.page-capability .people-section>.container{max-width:1720px;width:calc(100% - 144px)}
+html[lang=en] .capability .cap-hero h1{font-size:clamp(38px,4.1vw,72px);letter-spacing:-.055em}
+html[lang=en] .capability .cap-hero-description{font-size:16px}
+html[lang=en] .capability .cap-strip-item small{max-width:290px}
+html[lang=en] .capability .cap-hero .cap-eyebrow{font-size:10px;letter-spacing:.06em}
+@media(max-width:1050px){.page-capability .people-section>.container{width:calc(100% - 64px)}}
+@media(max-width:680px){.page-capability .people-section>.container{width:calc(100% - 40px)}html[lang=en] .capability .cap-hero h1{font-size:40px}html[lang=en] .capability .cap-hero-description{font-size:14px}.capability[data-product] .cap-contact .cap-button{align-self:flex-start}}
+@media(max-width:370px){html[lang=en] .capability .cap-hero h1{font-size:35px}.page-capability .people-section>.container{width:calc(100% - 32px)}}

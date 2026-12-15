@@ -1,51 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://robud.kr/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/movel/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/software/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/people/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/contact/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/privacy/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/movel/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/software/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/people/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/contact/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://robud.kr/en/privacy/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
+<url><loc>https://robud.kr/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/underwater/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/aerial/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/movel/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/software/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/people/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/contact/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/privacy/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/underwater/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/aerial/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/movel/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/software/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/people/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/contact/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://robud.kr/en/privacy/</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>

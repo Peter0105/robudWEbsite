@@ -21,9 +21,9 @@ for(const page of ['index.html','people/index.html','en/index.html','en/people/i
     assert.ok(!s.includes('이장원'));
   });
 }
-test('All twelve marketed routes are in the sitemap; simulation is not',()=>{
+test('All sixteen marketed routes are in the sitemap; simulation is not',()=>{
   const xml=get('public/sitemap.xml');
-  assert.equal((xml.match(/<loc>/g)||[]).length,12);
+  assert.equal((xml.match(/<loc>/g)||[]).length,16);
   assert.ok(xml.includes('https://robud.kr/people/'));
   assert.ok(xml.includes('https://robud.kr/en/people/'));
   assert.ok(!xml.includes('/studio/'));

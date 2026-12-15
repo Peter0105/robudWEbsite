@@ -6,7 +6,7 @@ const path = require('node:path');
 const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const read = p => fs.readFileSync(path.join(root,p),'utf8');
-const list = ['', 'movel/','software/','people/','contact/','privacy/'];
+const list = ['', 'underwater/', 'aerial/', 'movel/','software/','people/','contact/','privacy/'];
 const pages = [...list,...list.map(p=>'en/'+p)].map(p=>'public/'+p+'index.html');
 test('Public SEO consistency checks pass',()=>{
  const output=cp.execFileSync(process.execPath,[path.join(root,'scripts/check-seo.cjs')],{encoding:'utf8'});
@@ -19,7 +19,7 @@ test('README stays short and operational',()=>{
  assert.ok(s.includes('npm run check'));
 });
 test('Product stage and demo disclosure remain visible',()=>{
- assert.ok(read('public/index.html').includes('개발 시제품'));
+ assert.ok(read('public/index.html').includes('우선 개발 분야'));
  assert.ok(read('public/movel/index.html').includes('보정 이미지'));
  assert.ok(read('public/movel/index.html').includes('비의료 운동용 개발 시제품'));
  assert.ok(read('public/software/index.html').includes('시뮬레이션 데모'));
@@ -37,8 +37,8 @@ test('Structured data contains no invented offers or ratings',()=>{
   assert.ok(!/"(?:offers|review|aggregateRating)"/.test(json));
  }
 });
-test('Cloudflare project and public asset scope are unchanged',()=>{
+test('Cloudflare project is preserved and public assets are explicitly allowlisted',()=>{
  const config=JSON.parse(read('wrangler.jsonc'));
  assert.equal(config.name,'solitary-pond-e758');assert.equal(config.assets.directory,'./public');
- assert.equal(Object.keys(JSON.parse(read('docs/PUBLIC_ASSET_MANIFEST.json'))).length,9);
+ assert.equal(Object.keys(JSON.parse(read('docs/PUBLIC_ASSET_MANIFEST.json'))).length,27);
 });

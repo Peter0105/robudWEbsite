@@ -34,5 +34,131 @@
   "assets/social-cover.jpg": {
     "bytes": 69354,
     "sha256": "68fa85818f5e8d4e764df7e52be4e8ec3dd3f54c0a35be021b9e54c72d29670a"
+  },
+  "assets/capabilities/aerial-module.webp": {
+    "sha256": "5fbb69f33651d385158375d1bd8dd95c2cfe11d84b1fc3a8dfa49691b095d3d8",
+    "width": 880,
+    "height": 804,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/aerial-scene-1.webp": {
+    "sha256": "9004e9889c2538bda9dc4a5934d4976020405ec4a7042329bd54e9a63bcaf502",
+    "width": 930,
+    "height": 422,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/aerial-scene-3.webp": {
+    "sha256": "d6c62aea30084a4088a4027a760b25a67f42a0cf19cd7371c7cafb3903456d27",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/aerial-scene-4.webp": {
+    "sha256": "c9a0eeb65c33b1e18d4897aed2b0028ad0395a580c4706869c708232b66263f8",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/aerial-thumb.webp": {
+    "sha256": "285c2113c93c063b09066f50856cc86a47acd4bb945422a9dd2e46322460751d",
+    "width": 147,
+    "height": 160,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Product navigation thumbnail"
+  },
+  "assets/capabilities/aerial.webp": {
+    "sha256": "ad2c3d0d1010f0eb03efb68ad2d23cd56590f63c46b7f41acbb5ed673e9d4f6d",
+    "width": 1201,
+    "height": 1309,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/augmentation-scene-1.webp": {
+    "sha256": "e881698147a1a44056e469004399bdd01afbfc418e0e612e3442b106d25439fe",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/augmentation-scene-3.webp": {
+    "sha256": "d1d0a10049c1cbc8a6ab9335693fc979de677b8d5dbdaece9ab1934a25caef81",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/augmentation-scene-4.webp": {
+    "sha256": "b1381b21c2fdc58e8112534a91ddb132c7da276312719b27ad72fd26c3c1e12b",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/augmentation-thumb.webp": {
+    "sha256": "a3df269eaf31dc5f0ec3beef960e23537cd0c732a29dcb1c0fed588789b810ed",
+    "width": 160,
+    "height": 120,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Product navigation thumbnail"
+  },
+  "assets/capabilities/augmentation.webp": {
+    "sha256": "6df47bfa80d3fd9ad7e8201de80f8620c6e786e8422e3bdd3829dbdd3f138361",
+    "width": 1448,
+    "height": 1086,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/exoskeleton.webp": {
+    "sha256": "c347fc891a6061048d99e5d4eece6faf3d76b0e0363c6a347519b7ae4725dde6",
+    "width": 787,
+    "height": 1050,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/underwater-module.webp": {
+    "sha256": "a7b390957c61a13cb7f7caeb89b371c70469fedb2a9fa32754111f5be969df96",
+    "width": 880,
+    "height": 660,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/underwater-scene-2.webp": {
+    "sha256": "189d35354ed65db2397dc4425a5ef84a502c241167bb32510c8fdd958d66fa26",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/underwater-scene-3.webp": {
+    "sha256": "d5c66af25bb12adc3f50285cf27cbc1e56f09b4094cdd999bce50070a4bfd2e6",
+    "width": 929,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/underwater-scene-4.webp": {
+    "sha256": "a9fb8210fcbf1fc45216489107c466d5aa81831c122ed2da4dd4d30dd43a8437",
+    "width": 930,
+    "height": 423,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
+  },
+  "assets/capabilities/underwater-thumb.webp": {
+    "sha256": "2cb2913f5f57cb01ad0a6268d6894d05c2497c5298eb2eb322ea395b116a06db",
+    "width": 160,
+    "height": 120,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Product navigation thumbnail"
+  },
+  "assets/capabilities/underwater.webp": {
+    "sha256": "88638a8c00cc30cfcdd54c7883321cfb96f63fb92f5fbed524932adb2a9e44dc",
+    "width": 1448,
+    "height": 1086,
+    "source": "Prior approved web preview assets; development concept illustration, not actual product performance.",
+    "purpose": "Public product concept illustration"
   }
 }

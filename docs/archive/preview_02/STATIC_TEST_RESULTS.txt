@@ -1,0 +1,171 @@
+
+> robud-website@3.4.0-preview.2 check
+> node scripts/check.cjs && node scripts/check-seo.cjs
+
+PASS: 2571 static assertions; 20 HTML pages; 4 JavaScript syntax checks; 27 whitelisted assets.
+PASS: 353 SEO assertions; 16 public URLs; unique metadata and canonical paths.
+
+
+> robud-website@3.4.0-preview.2 test
+> node --test scripts/*.test.cjs
+
+TAP version 13
+# Subtest: valid settings are normalized
+ok 1 - valid settings are normalized
+  ---
+  duration_ms: 1.540379
+  type: 'test'
+  ...
+# Subtest: unknown modes are rejected
+ok 2 - unknown modes are rejected
+  ---
+  duration_ms: 0.585887
+  type: 'test'
+  ...
+# Subtest: unsafe or invalid numerical inputs are rejected for UI demo
+ok 3 - unsafe or invalid numerical inputs are rejected for UI demo
+  ---
+  duration_ms: 0.4103
+  type: 'test'
+  ...
+# Subtest: synthetic samples are bounded and finite for all modes
+ok 4 - synthetic samples are bounded and finite for all modes
+  ---
+  duration_ms: 9.860061
+  type: 'test'
+  ...
+# Subtest: negative or invalid time is rejected
+ok 5 - negative or invalid time is rejected
+  ---
+  duration_ms: 0.489441
+  type: 'test'
+  ...
+# Subtest: summary carries an explicit simulation label and correct peak/ROM
+ok 6 - summary carries an explicit simulation label and correct peak/ROM
+  ---
+  duration_ms: 0.499675
+  type: 'test'
+  ...
+# Subtest: empty records are rejected
+ok 7 - empty records are rejected
+  ---
+  duration_ms: 0.269898
+  type: 'test'
+  ...
+# Subtest: CSV labels all records as simulation and includes required columns
+ok 8 - CSV labels all records as simulation and includes required columns
+  ---
+  duration_ms: 0.393335
+  type: 'test'
+  ...
+# Subtest: CSV export rejects non-finite values and non-simulation data
+ok 9 - CSV export rejects non-finite values and non-simulation data
+  ---
+  duration_ms: 0.630804
+  type: 'test'
+  ...
+# Subtest: Team keeps the approved order and role split
+ok 10 - Team keeps the approved order and role split
+  ---
+  duration_ms: 2.557467
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: index.html
+ok 11 - Text-only team names and roles are pre-rendered without JavaScript: index.html
+  ---
+  duration_ms: 1.127214
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: people/index.html
+ok 12 - Text-only team names and roles are pre-rendered without JavaScript: people/index.html
+  ---
+  duration_ms: 0.46243
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: en/index.html
+ok 13 - Text-only team names and roles are pre-rendered without JavaScript: en/index.html
+  ---
+  duration_ms: 0.470952
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: en/people/index.html
+ok 14 - Text-only team names and roles are pre-rendered without JavaScript: en/people/index.html
+  ---
+  duration_ms: 0.457311
+  type: 'test'
+  ...
+# Subtest: All sixteen marketed routes are in the sitemap; simulation is not
+ok 15 - All sixteen marketed routes are in the sitemap; simulation is not
+  ---
+  duration_ms: 0.256989
+  type: 'test'
+  ...
+# Subtest: Published demo remains noindex and hardware-free
+ok 16 - Published demo remains noindex and hardware-free
+  ---
+  duration_ms: 1.125112
+  type: 'test'
+  ...
+# Subtest: Source-specified office and public mailbox remain present
+ok 17 - Source-specified office and public mailbox remain present
+  ---
+  duration_ms: 0.756284
+  type: 'test'
+  ...
+# Subtest: Team build is repeatable and does not modify unrelated HTML
+ok 18 - Team build is repeatable and does not modify unrelated HTML
+  ---
+  duration_ms: 62.520608
+  type: 'test'
+  ...
+# Subtest: Release includes no portrait files or placeholder avatars
+ok 19 - Release includes no portrait files or placeholder avatars
+  ---
+  duration_ms: 1.026472
+  type: 'test'
+  ...
+# Subtest: Public SEO consistency checks pass
+ok 20 - Public SEO consistency checks pass
+  ---
+  duration_ms: 55.266482
+  type: 'test'
+  ...
+# Subtest: README stays short and operational
+ok 21 - README stays short and operational
+  ---
+  duration_ms: 0.276018
+  type: 'test'
+  ...
+# Subtest: Product stage and demo disclosure remain visible
+ok 22 - Product stage and demo disclosure remain visible
+  ---
+  duration_ms: 5.943459
+  type: 'test'
+  ...
+# Subtest: No production commentary remains in public introductions
+ok 23 - No production commentary remains in public introductions
+  ---
+  duration_ms: 7.478369
+  type: 'test'
+  ...
+# Subtest: Structured data contains no invented offers or ratings
+ok 24 - Structured data contains no invented offers or ratings
+  ---
+  duration_ms: 1.504395
+  type: 'test'
+  ...
+# Subtest: Cloudflare project is preserved and public assets are explicitly allowlisted
+ok 25 - Cloudflare project is preserved and public assets are explicitly allowlisted
+  ---
+  duration_ms: 0.401097
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 171.428199

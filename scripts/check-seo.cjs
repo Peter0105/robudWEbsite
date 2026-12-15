@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const pub = path.join(root, 'public');
 const origin = 'https://robud.kr';
-const expected = ['', 'movel/', 'software/', 'people/', 'contact/', 'privacy/'];
+const expected = ['', 'underwater/', 'aerial/', 'movel/', 'software/', 'people/', 'contact/', 'privacy/'];
 const routes = [...expected, ...expected.map(p => 'en/' + p)];
 const read = file => fs.readFileSync(path.join(pub, file), 'utf8');
 const titleSet = new Set(), descriptionSet = new Set();
@@ -26,7 +26,7 @@ function textDecode(s) { return s.replaceAll('&amp;', '&').replaceAll('&#x27;', 
 const xml = read('sitemap.xml');
 const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 check(new Set(locs).size === locs.length, 'Duplicate sitemap URL');
-check(locs.length === routes.length, 'Sitemap must contain 12 public routes');
+check(locs.length === routes.length, 'Sitemap must contain 16 public routes');
 check(xml.includes('http://www.sitemaps.org/schemas/sitemap/0.9'), 'Invalid sitemap namespace');
 for (const route of routes) {
   const html = read(route + 'index.html');

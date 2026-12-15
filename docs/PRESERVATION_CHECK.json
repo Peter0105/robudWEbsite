@@ -1,0 +1,25 @@
+{
+  "compared_with": "approved preview 02",
+  "public_file_count": 58,
+  "changed_public_files": [],
+  "approved_public_identical": true,
+  "legacy_main_bodies_equal": {
+    "404.html": true,
+    "people/index.html": true,
+    "software/index.html": true,
+    "studio/index.html": true,
+    "en/404.html": true,
+    "contact/index.html": true,
+    "privacy/index.html": true,
+    "movel/index.html": true,
+    "en/people/index.html": true,
+    "en/software/index.html": true,
+    "en/studio/index.html": true,
+    "en/contact/index.html": true,
+    "en/privacy/index.html": true,
+    "en/movel/index.html": true
+  },
+  "wrangler_original_identical": true,
+  "team_original_identical": true,
+  "images_identical_to_approved": true
+}

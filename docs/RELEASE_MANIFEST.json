@@ -1,0 +1,297 @@
+{
+  "version": "3.4.0",
+  "date": "2026-12-15",
+  "deployment_executed": false,
+  "files": [
+    {
+      "path": "public/404.html",
+      "bytes": 7338,
+      "sha256": "b3be5325b0565a2eb5ff01d94ef4cc7532875071867cdcca32a3830140d17405"
+    },
+    {
+      "path": "public/_headers",
+      "bytes": 474,
+      "sha256": "b5cce778ce6e4f1e4ee93ac88b739d74dbc134c227b16c5c18444eb96b28b612"
+    },
+    {
+      "path": "public/aerial/index.html",
+      "bytes": 17727,
+      "sha256": "1c8458af6f680d39c8131c7946e7009f4cbf7d33fb20dd857493ecb9a9309e51"
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 7252,
+      "sha256": "883384af72fe9eb48b9df7efa597d91ccab80a940b8d0fa905ed0cc710af30f4"
+    },
+    {
+      "path": "public/assets/apple-touch-icon.png",
+      "bytes": 30929,
+      "sha256": "51d0a868770f4255915587dfb8f3d2f20444f75e3b34d5b3295a7768fbc160ff"
+    },
+    {
+      "path": "public/assets/capabilities/aerial-module.webp",
+      "bytes": 108546,
+      "sha256": "5fbb69f33651d385158375d1bd8dd95c2cfe11d84b1fc3a8dfa49691b095d3d8"
+    },
+    {
+      "path": "public/assets/capabilities/aerial-scene-1.webp",
+      "bytes": 511104,
+      "sha256": "9004e9889c2538bda9dc4a5934d4976020405ec4a7042329bd54e9a63bcaf502"
+    },
+    {
+      "path": "public/assets/capabilities/aerial-scene-3.webp",
+      "bytes": 490578,
+      "sha256": "d6c62aea30084a4088a4027a760b25a67f42a0cf19cd7371c7cafb3903456d27"
+    },
+    {
+      "path": "public/assets/capabilities/aerial-scene-4.webp",
+      "bytes": 511282,
+      "sha256": "c9a0eeb65c33b1e18d4897aed2b0028ad0395a580c4706869c708232b66263f8"
+    },
+    {
+      "path": "public/assets/capabilities/aerial-thumb.webp",
+      "bytes": 23194,
+      "sha256": "285c2113c93c063b09066f50856cc86a47acd4bb945422a9dd2e46322460751d"
+    },
+    {
+      "path": "public/assets/capabilities/aerial.webp",
+      "bytes": 846940,
+      "sha256": "ad2c3d0d1010f0eb03efb68ad2d23cd56590f63c46b7f41acbb5ed673e9d4f6d"
+    },
+    {
+      "path": "public/assets/capabilities/augmentation-scene-1.webp",
+      "bytes": 450856,
+      "sha256": "e881698147a1a44056e469004399bdd01afbfc418e0e612e3442b106d25439fe"
+    },
+    {
+      "path": "public/assets/capabilities/augmentation-scene-3.webp",
+      "bytes": 409394,
+      "sha256": "d1d0a10049c1cbc8a6ab9335693fc979de677b8d5dbdaece9ab1934a25caef81"
+    },
+    {
+      "path": "public/assets/capabilities/augmentation-scene-4.webp",
+      "bytes": 411196,
+      "sha256": "b1381b21c2fdc58e8112534a91ddb132c7da276312719b27ad72fd26c3c1e12b"
+    },
+    {
+      "path": "public/assets/capabilities/augmentation-thumb.webp",
+      "bytes": 26482,
+      "sha256": "a3df269eaf31dc5f0ec3beef960e23537cd0c732a29dcb1c0fed588789b810ed"
+    },
+    {
+      "path": "public/assets/capabilities/augmentation.webp",
+      "bytes": 1278378,
+      "sha256": "6df47bfa80d3fd9ad7e8201de80f8620c6e786e8422e3bdd3829dbdd3f138361"
+    },
+    {
+      "path": "public/assets/capabilities/exoskeleton.webp",
+      "bytes": 135052,
+      "sha256": "c347fc891a6061048d99e5d4eece6faf3d76b0e0363c6a347519b7ae4725dde6"
+    },
+    {
+      "path": "public/assets/capabilities/underwater-module.webp",
+      "bytes": 120804,
+      "sha256": "a7b390957c61a13cb7f7caeb89b371c70469fedb2a9fa32754111f5be969df96"
+    },
+    {
+      "path": "public/assets/capabilities/underwater-scene-2.webp",
+      "bytes": 498618,
+      "sha256": "189d35354ed65db2397dc4425a5ef84a502c241167bb32510c8fdd958d66fa26"
+    },
+    {
+      "path": "public/assets/capabilities/underwater-scene-3.webp",
+      "bytes": 565636,
+      "sha256": "d5c66af25bb12adc3f50285cf27cbc1e56f09b4094cdd999bce50070a4bfd2e6"
+    },
+    {
+      "path": "public/assets/capabilities/underwater-scene-4.webp",
+      "bytes": 499274,
+      "sha256": "a9fb8210fcbf1fc45216489107c466d5aa81831c122ed2da4dd4d30dd43a8437"
+    },
+    {
+      "path": "public/assets/capabilities/underwater-thumb.webp",
+      "bytes": 31450,
+      "sha256": "2cb2913f5f57cb01ad0a6268d6894d05c2497c5298eb2eb322ea395b116a06db"
+    },
+    {
+      "path": "public/assets/capabilities/underwater.webp",
+      "bytes": 1602590,
+      "sha256": "88638a8c00cc30cfcdd54c7883321cfb96f63fb92f5fbed524932adb2a9e44dc"
+    },
+    {
+      "path": "public/assets/favicon.ico",
+      "bytes": 11931,
+      "sha256": "a561fcaaa1e3cffd4f9f2578e6c42d8ea1493f3cbd22a450c22659a2eddd4b20"
+    },
+    {
+      "path": "public/assets/favicon.png",
+      "bytes": 34896,
+      "sha256": "98f87f8fb21992b95b5375bdb3c4a22fa26fb8aab3368c70602f45e1c87d6565"
+    },
+    {
+      "path": "public/assets/movel-studio-dark-800.webp",
+      "bytes": 23704,
+      "sha256": "dadad5bf0b51a6f725532d507e6aeddc32ce7cae1b55d2eb66bcbf1bae0b2bed"
+    },
+    {
+      "path": "public/assets/movel-studio-dark.webp",
+      "bytes": 71812,
+      "sha256": "d65c581104fbbe5598f3b9b08110894c278f2ee055ba2cb7f0c83f5ead9b9a85"
+    },
+    {
+      "path": "public/assets/movel-studio-light-800.webp",
+      "bytes": 34292,
+      "sha256": "4ae89ef3de269f05c8edc15bb8bb47341752172f3126bd94affd041e1dc40c7b"
+    },
+    {
+      "path": "public/assets/movel-studio-light.webp",
+      "bytes": 122380,
+      "sha256": "56e756a5da57c9fed718a6429b2093f83185a8c316b8744747e2a74f43488315"
+    },
+    {
+      "path": "public/assets/robud-logo.webp",
+      "bytes": 19858,
+      "sha256": "c6dd387bd6a4fb2337b2a1280f0a0069c99a3a96c4d5cfbe457a00762e54b93c"
+    },
+    {
+      "path": "public/assets/social-cover.jpg",
+      "bytes": 69354,
+      "sha256": "68fa85818f5e8d4e764df7e52be4e8ec3dd3f54c0a35be021b9e54c72d29670a"
+    },
+    {
+      "path": "public/capabilities.css",
+      "bytes": 26622,
+      "sha256": "a9bf90202e6e8e09b6f1eeedc75d8561d6d8ef4cd519b8eb84a695bd0c977ca1"
+    },
+    {
+      "path": "public/contact/index.html",
+      "bytes": 11193,
+      "sha256": "65fb4c566ce59d2225ddcca4bf538c0c724eb23a4bde24c6dd639210005bf30e"
+    },
+    {
+      "path": "public/en/404.html",
+      "bytes": 7365,
+      "sha256": "1a45d2c2b70faa61fc5b0ebcbb5fb8ff711c8ce3dbef30f7ddaa01f879360380"
+    },
+    {
+      "path": "public/en/aerial/index.html",
+      "bytes": 17497,
+      "sha256": "8ae0b630e208fbe8fa6f2581eda4813e9eba4e263533ab991f3f3411484a6381"
+    },
+    {
+      "path": "public/en/contact/index.html",
+      "bytes": 11152,
+      "sha256": "d5ff60442cd0e1da1b603adc6cce99a59714ebe59c812defea475e8c6ed4470d"
+    },
+    {
+      "path": "public/en/index.html",
+      "bytes": 20305,
+      "sha256": "46490ce7e06ea2e4913fd6510b20777fde5fbc89de963287b554208941f2c408"
+    },
+    {
+      "path": "public/en/movel/index.html",
+      "bytes": 14545,
+      "sha256": "53232d41da4bd58fc40f3374b6c12a0108d0bc9dcb9f518ffc586eb41ea8b575"
+    },
+    {
+      "path": "public/en/people/index.html",
+      "bytes": 13084,
+      "sha256": "1570db8fc99bc9b1f662372e779bf308dc5bea4f65f9871a75d752029f808335"
+    },
+    {
+      "path": "public/en/privacy/index.html",
+      "bytes": 10233,
+      "sha256": "78067d58126a86d8702ae9124388d370912d6a9d2fcf52791252d7a6906b3262"
+    },
+    {
+      "path": "public/en/software/index.html",
+      "bytes": 12684,
+      "sha256": "aa5bbdb009e35f9359957dc731bf9a897929c2385961cd1eaf82efe076c696c6"
+    },
+    {
+      "path": "public/en/studio/index.html",
+      "bytes": 11057,
+      "sha256": "1f19f8fb03a1ec796d7f16e60ddf7a5e688d3f413c610887f39882f07ce446dd"
+    },
+    {
+      "path": "public/en/underwater/index.html",
+      "bytes": 17667,
+      "sha256": "49cc8b5de0d55006d3060bb9064ce12491bdb3f352f64f9d042377fa1146aa85"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 20331,
+      "sha256": "c66170323cb5347485b68c0e59b5fa1b8675e594d0c209715053c94666a68e1c"
+    },
+    {
+      "path": "public/movel/index.html",
+      "bytes": 14799,
+      "sha256": "cbab08c70694c062a1fb2026d6f9526de70c3f26274eebbd048cf547e3f2a95a"
+    },
+    {
+      "path": "public/navigation.css",
+      "bytes": 3484,
+      "sha256": "288995e5a71ec697c12ed9554981835b36e2893bb66931add6dd41829debf51c"
+    },
+    {
+      "path": "public/navigation.js",
+      "bytes": 3548,
+      "sha256": "eac6eeb1e6e886e0acb8c2a7dbbd85dcf2791a6a9e33e408130d032f335db2e0"
+    },
+    {
+      "path": "public/people/index.html",
+      "bytes": 12926,
+      "sha256": "44a658b51bd37833eb9e6264a43b55bc75e02a7a9e8b4d1ca6bd35c1cbcdd469"
+    },
+    {
+      "path": "public/privacy/index.html",
+      "bytes": 10582,
+      "sha256": "564b137241185e3f8b75e2d70c521935f7e815799aa3c622901e48803e833a4e"
+    },
+    {
+      "path": "public/robots.txt",
+      "bytes": 62,
+      "sha256": "920ef91b891c46a446f1cecde7a35375bbb937c4e9aa4f37120ba8c0623cd96a"
+    },
+    {
+      "path": "public/sitemap.xml",
+      "bytes": 1350,
+      "sha256": "ab67fae3d91fcb745af4971262f87d9dd76af2cb1bdfbe699bc189d6e25d86db"
+    },
+    {
+      "path": "public/software/index.html",
+      "bytes": 12856,
+      "sha256": "5768e7dcb16c6d43aed8735540b5246078333dc9fd5fc03df887584ce66790a3"
+    },
+    {
+      "path": "public/studio/demo-engine.js",
+      "bytes": 3016,
+      "sha256": "9707f50248de7d5d7d22c24bbe3fb0b6f68a1dbf11ef934938432d53a756c560"
+    },
+    {
+      "path": "public/studio/demo.js",
+      "bytes": 7611,
+      "sha256": "a0bbc892bd0be08caac397c619f726457b5b5b1de597980873682891c18007c6"
+    },
+    {
+      "path": "public/studio/index.html",
+      "bytes": 11062,
+      "sha256": "090d5b4e47e6d1e13c8d68466502aafa36762e3b7a7ce098da08045e64f22bbb"
+    },
+    {
+      "path": "public/studio/studio.css",
+      "bytes": 4788,
+      "sha256": "76638422c4ab245bf1a8bb0fc91c4ee9123dd829da71bea626e6f4efaee84a59"
+    },
+    {
+      "path": "public/styles.css",
+      "bytes": 33565,
+      "sha256": "01aa543da0574b8f6b120a606217ae444efac3a101dc26c07eb2efbe35f546f9"
+    },
+    {
+      "path": "public/underwater/index.html",
+      "bytes": 17726,
+      "sha256": "36d589038323a2b33ebee9ed67aab419aa9809c436271dc2daf1539f9cd68b51"
+    }
+  ]
+}

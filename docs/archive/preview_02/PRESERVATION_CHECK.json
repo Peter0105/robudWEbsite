@@ -1,0 +1,24 @@
+{
+  "legacy_pages": {
+    "404.html": true,
+    "people/index.html": true,
+    "contact/index.html": true,
+    "software/index.html": true,
+    "movel/index.html": true,
+    "studio/index.html": true,
+    "privacy/index.html": true,
+    "en/404.html": true,
+    "en/people/index.html": true,
+    "en/contact/index.html": true,
+    "en/software/index.html": true,
+    "en/movel/index.html": true,
+    "en/studio/index.html": true,
+    "en/privacy/index.html": true
+  },
+  "original_assets_unchanged": true,
+  "hero_originals_unchanged": true,
+  "wrangler_unchanged": true,
+  "shared_original_css_unchanged": true,
+  "shared_original_js_unchanged": true,
+  "team_data_unchanged": true
+}

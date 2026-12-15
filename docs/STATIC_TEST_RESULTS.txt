@@ -1,0 +1,216 @@
+
+> robud-website@3.4.0 build
+> npm run check && npm test
+
+
+> robud-website@3.4.0 check
+> node scripts/check.cjs && node scripts/check-seo.cjs
+
+PASS: 2571 static assertions; 20 HTML pages; 4 JavaScript syntax checks; 27 whitelisted assets.
+PASS: 353 SEO assertions; 16 public URLs; unique metadata and canonical paths.
+
+> robud-website@3.4.0 test
+> node --test scripts/*.test.cjs
+
+TAP version 13
+# Subtest: valid settings are normalized
+ok 1 - valid settings are normalized
+  ---
+  duration_ms: 2.069647
+  type: 'test'
+  ...
+# Subtest: unknown modes are rejected
+ok 2 - unknown modes are rejected
+  ---
+  duration_ms: 0.608753
+  type: 'test'
+  ...
+# Subtest: unsafe or invalid numerical inputs are rejected for UI demo
+ok 3 - unsafe or invalid numerical inputs are rejected for UI demo
+  ---
+  duration_ms: 0.473783
+  type: 'test'
+  ...
+# Subtest: synthetic samples are bounded and finite for all modes
+ok 4 - synthetic samples are bounded and finite for all modes
+  ---
+  duration_ms: 26.639608
+  type: 'test'
+  ...
+# Subtest: negative or invalid time is rejected
+ok 5 - negative or invalid time is rejected
+  ---
+  duration_ms: 5.34274
+  type: 'test'
+  ...
+# Subtest: summary carries an explicit simulation label and correct peak/ROM
+ok 6 - summary carries an explicit simulation label and correct peak/ROM
+  ---
+  duration_ms: 1.11086
+  type: 'test'
+  ...
+# Subtest: empty records are rejected
+ok 7 - empty records are rejected
+  ---
+  duration_ms: 0.292867
+  type: 'test'
+  ...
+# Subtest: CSV labels all records as simulation and includes required columns
+ok 8 - CSV labels all records as simulation and includes required columns
+  ---
+  duration_ms: 0.81986
+  type: 'test'
+  ...
+# Subtest: CSV export rejects non-finite values and non-simulation data
+ok 9 - CSV export rejects non-finite values and non-simulation data
+  ---
+  duration_ms: 5.121423
+  type: 'test'
+  ...
+# Subtest: All 20 HTML pages carry four product destinations, in approved order
+ok 10 - All 20 HTML pages carry four product destinations, in approved order
+  ---
+  duration_ms: 13.668508
+  type: 'test'
+  ...
+# Subtest: Language switches preserve content routes; error pages recover to translated home
+ok 11 - Language switches preserve content routes; error pages recover to translated home
+  ---
+  duration_ms: 2.672669
+  type: 'test'
+  ...
+# Subtest: Logo and company links resolve to capability home and about section
+ok 12 - Logo and company links resolve to capability home and about section
+  ---
+  duration_ms: 19.488088
+  type: 'test'
+  ...
+# Subtest: Capability pages retain development-stage disclosures in both languages
+ok 13 - Capability pages retain development-stage disclosures in both languages
+  ---
+  duration_ms: 14.632881
+  type: 'test'
+  ...
+# Subtest: Review iframe and embedded offline preview do not leak into deployed pages
+ok 14 - Review iframe and embedded offline preview do not leak into deployed pages
+  ---
+  duration_ms: 4.703555
+  type: 'test'
+  ...
+# Subtest: Release version is final and all public assets remain separate files
+ok 15 - Release version is final and all public assets remain separate files
+  ---
+  duration_ms: 1.117924
+  type: 'test'
+  ...
+# Subtest: Local preview serves only public files, handles errors, and never accepts submissions
+ok 16 - Local preview serves only public files, handles errors, and never accepts submissions
+  ---
+  duration_ms: 340.793432
+  type: 'test'
+  ...
+# Subtest: Team keeps the approved order and role split
+ok 17 - Team keeps the approved order and role split
+  ---
+  duration_ms: 2.630249
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: index.html
+ok 18 - Text-only team names and roles are pre-rendered without JavaScript: index.html
+  ---
+  duration_ms: 0.934296
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: people/index.html
+ok 19 - Text-only team names and roles are pre-rendered without JavaScript: people/index.html
+  ---
+  duration_ms: 0.358885
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: en/index.html
+ok 20 - Text-only team names and roles are pre-rendered without JavaScript: en/index.html
+  ---
+  duration_ms: 0.559861
+  type: 'test'
+  ...
+# Subtest: Text-only team names and roles are pre-rendered without JavaScript: en/people/index.html
+ok 21 - Text-only team names and roles are pre-rendered without JavaScript: en/people/index.html
+  ---
+  duration_ms: 0.615638
+  type: 'test'
+  ...
+# Subtest: All sixteen marketed routes are in the sitemap; simulation is not
+ok 22 - All sixteen marketed routes are in the sitemap; simulation is not
+  ---
+  duration_ms: 0.314377
+  type: 'test'
+  ...
+# Subtest: Published demo remains noindex and hardware-free
+ok 23 - Published demo remains noindex and hardware-free
+  ---
+  duration_ms: 0.949421
+  type: 'test'
+  ...
+# Subtest: Source-specified office and public mailbox remain present
+ok 24 - Source-specified office and public mailbox remain present
+  ---
+  duration_ms: 0.722653
+  type: 'test'
+  ...
+# Subtest: Team build is repeatable and does not modify unrelated HTML
+ok 25 - Team build is repeatable and does not modify unrelated HTML
+  ---
+  duration_ms: 92.180415
+  type: 'test'
+  ...
+# Subtest: Release includes no portrait files or placeholder avatars
+ok 26 - Release includes no portrait files or placeholder avatars
+  ---
+  duration_ms: 3.005954
+  type: 'test'
+  ...
+# Subtest: Public SEO consistency checks pass
+ok 27 - Public SEO consistency checks pass
+  ---
+  duration_ms: 156.437325
+  type: 'test'
+  ...
+# Subtest: README stays short and operational
+ok 28 - README stays short and operational
+  ---
+  duration_ms: 1.070834
+  type: 'test'
+  ...
+# Subtest: Product stage and demo disclosure remain visible
+ok 29 - Product stage and demo disclosure remain visible
+  ---
+  duration_ms: 3.57513
+  type: 'test'
+  ...
+# Subtest: No production commentary remains in public introductions
+ok 30 - No production commentary remains in public introductions
+  ---
+  duration_ms: 2.471606
+  type: 'test'
+  ...
+# Subtest: Structured data contains no invented offers or ratings
+ok 31 - Structured data contains no invented offers or ratings
+  ---
+  duration_ms: 6.467946
+  type: 'test'
+  ...
+# Subtest: Cloudflare project is preserved and public assets are explicitly allowlisted
+ok 32 - Cloudflare project is preserved and public assets are explicitly allowlisted
+  ---
+  duration_ms: 0.46837
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 550.386485

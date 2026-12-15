@@ -1,0 +1,25 @@
+PASS Contact requires name, email, message
+PASS Contact copy fallback provides complete draft
+PASS Contact prepares mailto without sending
+PASS en/Contact requires name, email, message
+PASS en/Contact copy fallback provides complete draft
+PASS en/Contact prepares mailto without sending
+PASS Simulation produces an exportable record
+PASS Simulation export clearly marked synthetic
+PASS Simulation record can be cleared
+PASS en/Simulation produces an exportable record
+PASS en/Simulation export clearly marked synthetic
+PASS en/Simulation record can be cleared
+PASS MOVEL photo enlargement opens
+PASS MOVEL photo enlargement closes
+PASS Mobile touch exposes four products
+PASS Mobile product /underwater/
+PASS Mobile product /aerial/
+PASS Mobile product /movel/
+PASS Mobile product /
+PASS Small mobile menu scrolls to contact
+PASS Small mobile contact navigation
+PASS No JavaScript runtime errors
+PASS No external network requests
+PASS No failed asset requests
+{"passed": true, "routes": 20, "responsive_cases": 100, "interactions": 40, "exception": null}

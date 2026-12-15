@@ -1,0 +1,1119 @@
+{
+  "environment": "In-memory offline Chromium preview of the byte-identical approved public files; not live robud.kr",
+  "routes": [
+    {
+      "path": "/404.html",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/aerial/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/contact/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/404.html",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/aerial/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/contact/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/movel/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/people/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/privacy/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/software/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/studio/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/en/underwater/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/movel/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/people/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/privacy/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/software/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/studio/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    },
+    {
+      "path": "/underwater/",
+      "mode": "offline-render",
+      "h1": 1,
+      "image_errors": [],
+      "product_links": 4
+    }
+  ],
+  "responsive": [
+    {
+      "path": "/404.html",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/aerial/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/contact/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/404.html",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/aerial/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/contact/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/movel/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/people/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/privacy/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/software/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/studio/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/en/underwater/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/movel/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/people/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/privacy/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/software/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/studio/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/underwater/",
+      "width": 320,
+      "overflow": false,
+      "viewport": 320,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "path": "/404.html",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/aerial/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/contact/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/404.html",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/aerial/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/contact/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/movel/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/people/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/privacy/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/software/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/studio/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/en/underwater/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/movel/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/people/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/privacy/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/software/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/studio/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/underwater/",
+      "width": 390,
+      "overflow": false,
+      "viewport": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "path": "/404.html",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/aerial/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/contact/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/404.html",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/aerial/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/contact/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/movel/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/people/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/privacy/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/software/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/studio/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/en/underwater/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/movel/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/people/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/privacy/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/software/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/studio/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/underwater/",
+      "width": 768,
+      "overflow": false,
+      "viewport": 768,
+      "document": 768,
+      "body": 768
+    },
+    {
+      "path": "/404.html",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/aerial/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/contact/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/404.html",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/aerial/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/contact/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/movel/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/people/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/privacy/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/software/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/studio/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/en/underwater/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/movel/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/people/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/privacy/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/software/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/studio/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/underwater/",
+      "width": 1024,
+      "overflow": false,
+      "viewport": 1024,
+      "document": 1024,
+      "body": 1024
+    },
+    {
+      "path": "/404.html",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/aerial/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/contact/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/404.html",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/aerial/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/contact/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/movel/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/people/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/privacy/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/software/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/studio/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/en/underwater/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/movel/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/people/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/privacy/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/software/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/studio/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    },
+    {
+      "path": "/underwater/",
+      "width": 1920,
+      "overflow": false,
+      "viewport": 1920,
+      "document": 1920,
+      "body": 1920
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Home opens capability augmentation",
+      "pass": true
+    },
+    {
+      "name": "Desktop hover exposes four products",
+      "pass": true
+    },
+    {
+      "name": "Product navigation /underwater/",
+      "pass": true
+    },
+    {
+      "name": "English keeps product /underwater/",
+      "pass": true
+    },
+    {
+      "name": "Product navigation /aerial/",
+      "pass": true
+    },
+    {
+      "name": "English keeps product /aerial/",
+      "pass": true
+    },
+    {
+      "name": "Product navigation /movel/",
+      "pass": true
+    },
+    {
+      "name": "English keeps product /movel/",
+      "pass": true
+    },
+    {
+      "name": "Product navigation /",
+      "pass": true
+    },
+    {
+      "name": "English keeps product /",
+      "pass": true
+    },
+    {
+      "name": "Keyboard ArrowDown opens and focuses first product",
+      "pass": true
+    },
+    {
+      "name": "Keyboard End reaches MOVEL",
+      "pass": true
+    },
+    {
+      "name": "Keyboard Home reaches augmentation",
+      "pass": true
+    },
+    {
+      "name": "Escape closes disclosure and restores trigger focus",
+      "pass": true
+    },
+    {
+      "name": "Click opens disclosure",
+      "pass": true
+    },
+    {
+      "name": "Outside click closes disclosure",
+      "pass": true
+    },
+    {
+      "name": "Contact requires name, email, message",
+      "pass": true
+    },
+    {
+      "name": "Contact copy fallback provides complete draft",
+      "pass": true,
+      "detail": "Copy event checked; OS clipboard not read in offline context"
+    },
+    {
+      "name": "Contact prepares mailto without sending",
+      "pass": true
+    },
+    {
+      "name": "en/Contact requires name, email, message",
+      "pass": true
+    },
+    {
+      "name": "en/Contact copy fallback provides complete draft",
+      "pass": true,
+      "detail": "Copy event checked; OS clipboard not read in offline context"
+    },
+    {
+      "name": "en/Contact prepares mailto without sending",
+      "pass": true
+    },
+    {
+      "name": "Simulation produces an exportable record",
+      "pass": true
+    },
+    {
+      "name": "Simulation export clearly marked synthetic",
+      "pass": true
+    },
+    {
+      "name": "Simulation record can be cleared",
+      "pass": true
+    },
+    {
+      "name": "en/Simulation produces an exportable record",
+      "pass": true
+    },
+    {
+      "name": "en/Simulation export clearly marked synthetic",
+      "pass": true
+    },
+    {
+      "name": "en/Simulation record can be cleared",
+      "pass": true
+    },
+    {
+      "name": "MOVEL photo enlargement opens",
+      "pass": true
+    },
+    {
+      "name": "MOVEL photo enlargement closes",
+      "pass": true
+    },
+    {
+      "name": "Mobile touch exposes four products",
+      "pass": true
+    },
+    {
+      "name": "Mobile product /underwater/",
+      "pass": true
+    },
+    {
+      "name": "Mobile product /aerial/",
+      "pass": true
+    },
+    {
+      "name": "Mobile product /movel/",
+      "pass": true
+    },
+    {
+      "name": "Mobile product /",
+      "pass": true
+    },
+    {
+      "name": "Small mobile menu scrolls to contact",
+      "pass": true
+    },
+    {
+      "name": "Small mobile contact navigation",
+      "pass": true
+    },
+    {
+      "name": "No JavaScript runtime errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No external network requests",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No failed asset requests",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external_requests": [],
+  "failed_requests": [],
+  "browser_version": "144.0.7559.96",
+  "passed": true
+}

@@ -1,0 +1,23 @@
+ROBUD 배포 점검: http://127.0.0.1:8000
+
+PASS  robots.txt — HTTP 200, 텍스트, 전체 수집 허용
+PASS  사이트맵 — 공개 페이지 16개
+INFO  / — HTTP 200, title 1개
+INFO  /underwater/ — HTTP 200, title 1개
+INFO  /aerial/ — HTTP 200, title 1개
+INFO  /movel/ — HTTP 200, title 1개
+INFO  /software/ — HTTP 200, title 1개
+INFO  /people/ — HTTP 200, title 1개
+INFO  /contact/ — HTTP 200, title 1개
+INFO  /privacy/ — HTTP 200, title 1개
+INFO  /en/ — HTTP 200, title 1개
+INFO  /en/underwater/ — HTTP 200, title 1개
+INFO  /en/aerial/ — HTTP 200, title 1개
+INFO  /en/movel/ — HTTP 200, title 1개
+INFO  /en/software/ — HTTP 200, title 1개
+INFO  /en/people/ — HTTP 200, title 1개
+INFO  /en/contact/ — HTTP 200, title 1개
+INFO  /en/privacy/ — HTTP 200, title 1개
+
+오류 0 / 확인 필요 0
+이 검사는 일반 HTTP 응답만 확인합니다. Googlebot·Yeti 접근과 색인 여부는 각 검색 도구에서 확인하세요.

@@ -1,20 +1,22 @@
 {
   "name": "robud-website",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "private": true,
-  "description": "ROBUD / Movel — product, software, people and contact website",
+  "description": "ROBUD — capability augmentation, underwater mobility, aerial mobility and MOVEL",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "check": "node scripts/check.cjs && node scripts/check-seo.cjs",
     "test": "node --test scripts/*.test.cjs",
     "team": "node scripts/build-team.cjs",
-    "check:live": "node scripts/check-live.cjs"
+    "check:live": "node scripts/check-live.cjs",
+    "preview": "node scripts/preview.cjs",
+    "build": "npm run check && npm test"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   }
 }

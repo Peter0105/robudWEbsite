@@ -1,0 +1,229 @@
+{
+  "scope": "Offline single-file preview interaction and rendering checks; no deployment or real email sending.",
+  "checks": [
+    {
+      "name": "Default home is capability augmentation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Desktop hover opens a compact menu with exactly four products",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Pointer can move from trigger into menu and select Underwater",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "KO/EN switch stays on the same product",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "MOVEL opens the real v3.3 product page, not a placeholder",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Capability menu item returns to the default homepage",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Existing nav route works: /software/",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Existing nav route works: /people/",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Existing nav route works: /contact/",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "ROBUD menu targets the homepage company/technology section",
+      "passed": true,
+      "detail": 219.6
+    },
+    {
+      "name": "Keyboard: arrow keys, End and Escape; focus returns to trigger",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Tab order reaches all four products and closes on leaving the menu",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Outside click dismisses desktop menu",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All bundled routes have four product links, one h1, and no broken loaded images",
+      "passed": true,
+      "detail": 20
+    },
+    {
+      "name": "Mobile touch: hamburger → Products → product; menu closes on navigation",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "layouts": [
+    {
+      "route": "/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/underwater/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/aerial/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/movel/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/en/aerial/",
+      "width": 320,
+      "scrollWidth": 320,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/underwater/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/aerial/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/movel/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/aerial/",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/underwater/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/aerial/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/movel/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/en/aerial/",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    },
+    {
+      "route": "/underwater/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    },
+    {
+      "route": "/aerial/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    },
+    {
+      "route": "/movel/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    },
+    {
+      "route": "/en/aerial/",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "external_requests": [],
+  "passed": true
+}
